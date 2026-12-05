@@ -1,35 +1,485 @@
 {
-  "updated": "2026-12-02T14:27:23.235281+00:00",
+  "updated": "2026-12-04T05:16:58.996725+00:00",
   "sections": [
     {
       "id": "greek",
       "title": "Greek News",
-      "lead": null,
-      "items": []
+      "lead": {
+        "title": "Τίτλοι τέλους για το ιστορικό εργοστάσιο της Ford στην Κολονία",
+        "url": "https://www.efsyn.gr/kosmos/1523293/titloi-teloys-gia-to-istoriko-ergostasio-tis-ford-stin-kolonia/",
+        "snippet": "Η μονάδα που θεμελίωσαν Φορντ και Αντενάουερ το 1930 θα σταματήσει να λειτουργεί το 2028, επιβεβαιώνοντας την κρίση της αυτοκινητοβιομηχανίας στη Γερμανία.",
+        "source": "EfSyn"
+      },
+      "items": [
+        {
+          "title": "Χιλιάδες μαθητές σε σχολεία «ψυγεία» εν μέσω χειμώνα – Η κυβέρνηση πετάει τις ευθύνες στους δήμους",
+          "url": "https://www.efsyn.gr/ellada/1523290/hiliades-mathites-se-sholeia-psygeia-en-meso-heimona-i-kyvernisi-petaei-tis-eythynes-stoys-dimoys/",
+          "snippet": "Χιλιάδες παιδιά σε Αθήνα και Θεσσαλονίκη κάνουν μάθημα σε σχολεία-ψυγεία, με την κυβέρνηση διά στόματος Παύλου Μαρινάκη να «νίπτει τας χείρας» της, δηλώνοντας ότι η θέρμανση είναι αποκλειστική ευθύνη της τοπικής αυτοδιοίκησης.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Καιρός: Νέα ψυχρή εισβολή σε όλη τη χώρα από την Κυριακή – Τσουχτερό κρύο και χιόνια στην Αττική",
+          "url": "https://www.efsyn.gr/ellada/1523285/kairos-nea-psyhri-eisvoli-se-oli-ti-hora-apo-tin-kyriaki-hionia-akoma-kai-stin-attiki/",
+          "snippet": "Νέα ψυχρή εισβολή αναμένεται να χτυπήσει από την Κυριακή τη χώρα, με τον υδράργυρο να σημειώνει αισθητή πτώση και τις χιονοπτώσεις να επεκτείνονται ακόμη και σε περιοχές με χαμηλό υψόμετρο. Η μεταβολή αυτή θα έρθει μετά από μια πρόσκαιρη ανάπαυλα σήμερα Παρασκευή, κατά την οποία ",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Ανανέωση",
+          "url": "https://www.efsyn.gr/aytokinito/1520537/ananeosi/",
+          "snippet": "Το ανανεωμένο Renault 5 E-Tech electric ανεβάζει τον πήχη στην αυτονομία, φτάνοντας πλέον έως τα 321 χλμ. με την μπαταρία των 40 kWh (120 hp) και έως τα 425 χλμ. με εκείνη των 52 kWh (150 hp) χάρη σε αεροδυναμικές και ηλεκτρονικές βελτιώσεις. Στον εξοπλισμό προστίθεται η έξυπνη λ",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Εορτολόγιο: Ποιοι γιορτάζουν σήμερα 4 Δεκεμβρίου",
+          "url": "https://www.efsyn.gr/ellada/1523282/eortologio-poioi-giortazoyn-simera-4-dekemvrioy/",
+          "snippet": "Σήμερα, Τετάρτη 4 Δεκεμβρίου σύμφωνα με το εορτολόγιο τιμάται η μνήμη των Βαρβάρας της μεγαλομάρτυρος, Ιερομάρτυρος Σεραφείμ επισκόπου Φαναρίου και Νεοχωρίου Τα ονόματα που γιορτάζουν σήμερα, είναι τα εξής: Βαρβάρα, Ρούλα, Ρίτσα, Βαρβάρω, Βαρβαρούλα, Βαρβαρίτσα, Σεραφείμ, Σεραφει",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Παρέμβαση από το Αμερικανικό Ελληνικό Ινστιτούτο για τα F-35: Καλεί τον Τραμπ να πει «όχι» στην Τουρκία",
+          "url": "https://www.efsyn.gr/kosmos/1523278/paremvasi-apo-to-amerikaniko-elliniko-institoyto-gia-ta-f-35-kalei-ton-tramp-na-pei-ohi-stin-toyrkia/",
+          "snippet": "Τη διατήρηση του αποκλεισμού της Τουρκίας από το πρόγραμμα των μαχητικών αεροσκαφών F-35, ακόμη και στην περίπτωση που η Άγκυρα απαλλαγεί από τα ρωσικά αντιαεροπορικά συστήματα S-400, ζητά από την κυβέρνηση Τραμπ το Αμερικανικό Ελληνικό Ινστιτούτο (AHI), καλώντας παράλληλα το Κογ",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Ο Τραμπ εμμένει για μείωση των επιτοκίων – Τι είπε με τον επικεφαλής της Fed",
+          "url": "https://www.efsyn.gr/kosmos/1523275/o-tramp-emmenei-gia-meiosi-ton-epitokion-ti-eipe-me-ton-epikefalis-tis-fed/",
+          "snippet": "«Η χώρα μας γίνεται ακόμη πιο ισχυρή. Έχουμε καλύτερη πιστοληπτική ικανότητα και θα έπρεπε να έχουμε το χαμηλότερο επιτόκιο στον κόσμο», υποστήριξε.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Αττική: Πού έχει διακοπεί η κυκλοφορία λόγω παγετού",
+          "url": "https://www.efsyn.gr/ellada/1523272/attiki-poy-ehei-diakopei-i-kykloforia-logo-pagetoy/",
+          "snippet": "Κλειστή η λεωφόρος Πάρνηθος από το ύψος του τελεφερίκ.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Η Παρί Σεν Ζερμέν καταγγέλλει ναζιστικούς χαιρετισμούς – Θα καταθέσει μήνυση στην εξέδρα της Ρόμα",
+          "url": "https://www.efsyn.gr/athlitismos/1523269/i-pari-sen-zermen-kataggellei-nazistikoys-hairetismoys-tha-katathesei-minysi-stin-exedra-tis-roma/",
+          "snippet": "Η Παρί Σεν Ζερμέν ανακοίνωσε σήμερα ότι θα καταθέσει μήνυση κατά αγνώστων, έπειτα από τον εντοπισμό ναζιστικών χαιρετισμών που φέρεται να πραγματοποιήθηκαν στην εξέδρα των φιλοξενούμενων στο «Παρκ ντε Πρενς», κατά τη διάρκεια της αναμέτρησης με τη Ρόμα την περασμένη Τετάρτη (25/1",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Βίντεο-ντοκουμέντο: Η σύλληψη του 62χρονου που ήταν μέσα στο αυτοκίνητο με το 8χρονο κορίτσι",
+          "url": "https://www.efsyn.gr/ellada/1523265/vinteo-ntokoymento-i-syllipsi-toy-62hronoy-poy-itan-mesa-sto-aytokinito-me-to-8hrono-koritsi/",
+          "snippet": "Ο 62χρονος ήταν περίπου μισή ώρα με το μικρό κορίτσι μέσα στο όχημα.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "WSJ για ουκρανικό: Διχογνωμία στον Λευκό Οίκο – Ο Ρούμπιο αμφισβητεί την ετοιμότητα της Ρωσίας για ειρήνη",
+          "url": "https://www.efsyn.gr/kosmos/1523257/wsj-gia-oykraniko-dihognomia-ston-leyko-oiko-o-roympio-amfisvitei-tin-etoimotita-tis-rosias-gia-eirini/",
+          "snippet": "Σε εντελώς διαφορετική γραμμή από τον πρόεδρο Τραμπ ο Αμερικανός υπουργός Εξωτερικών.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Θεσσαλονίκη: Πάνω από 12.000 προϊόντα μαϊμού ήταν έτοιμα να βγουν στην αγορά – Συνελήφθη «αχυράνθρωπος»",
+          "url": "https://www.efsyn.gr/ellada/1523256/thessaloniki-pano-apo-12-000-proionta-maimoy-itan-etoima-na-vgoyn-stin-agora-synelifthi-ahyranthropos/",
+          "snippet": "Η απομίμηση ήταν ιδιαίτερα προσεγμένη, τόσο στα σήματα όσο και στις συσκευασίες.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "«Αψηφώντας τη βαρύτητα»: Συγκίνηση για τον Νίκο Γκάλη – Παρουσίασε την αυτοβιογραφία του [εικόνες – βίντεο]",
+          "url": "https://www.efsyn.gr/athlitismos/1523248/apsifontas-ti-varytita-sygkinisi-gia-ton-niko-gkali-paroysiase-tin-aytoviografia-toy-eikones-vinteo/",
+          "snippet": "Ένα παρατεταμένο χειροκρότημα, μερικά λόγια από καρδιάς και πολλά χαμόγελα για τον άνθρωπο που άλλαξε τον ελληνικό αθλητισμό.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "Ευρώπη: Υψηλότατο το κόστος από τις ακραίες καιρικές συνθήκες του 2026 – Ξεπερνά τα 110 δισ. ευρώ",
+          "url": "https://www.efsyn.gr/periballon/1523246/eyropi-ypsilotato-to-kostos-apo-tis-akraies-kairikes-synthikes-toy-2026-xeperna-ta-110-dis-eyro/",
+          "snippet": "Τα ακραία καιρικά φαινόμενα εκτιμάται ότι θα οδηγήσουν σε αύξηση των τιμών των τροφίμων στις χώρες της ευρωζώνης.",
+          "source": "EfSyn"
+        },
+        {
+          "title": "«Ελ. Βενιζέλος»: Συνελήφθη 54χρονος «κούριερ» με 19,5 κιλά κάνναβης υδροπονικής καλλιέργειας",
+          "url": "https://www.efsyn.gr/ellada/1523241/el-venizelos-synelifthi-54hronos-koyrier-me-195-kila-kannavis-ydroponikis-kalliergeias/",
+          "snippet": "Μεγάλη ποσότητα ακατέργαστης κάνναβης υδροπονικής καλλιέργειας (skunk), εντοπίστηκε σε αποσκευή 54χρονου, ο οποίος συνελήφθη χθες στο αεροδρόμιο «Ελευθέριος Βενιζέλος», από αστυνομικούς της διεύθυνσης Αντιμετώπισης Οργανωμένου Εγκλήματος. Σύμφωνα με την ΕΛ.ΑΣ., ο 54χρονος, ο οποί",
+          "source": "EfSyn"
+        }
+      ]
     },
     {
       "id": "world",
       "title": "World",
-      "lead": null,
-      "items": []
+      "lead": {
+        "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+        "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+        "snippet": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+        "source": "NYT World"
+      },
+      "items": [
+        {
+          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+          "snippet": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+          "snippet": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+          "snippet": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+          "snippet": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+          "snippet": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+          "source": "NYT World"
+        },
+        {
+          "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+          "snippet": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+          "snippet": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "snippet": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+          "snippet": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "snippet": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+          "source": "NYT World"
+        },
+        {
+          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+          "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+          "snippet": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+          "snippet": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+          "snippet": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+          "source": "NYT World"
+        },
+        {
+          "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+          "snippet": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+          "source": "NYT World"
+        }
+      ]
     },
     {
       "id": "tech",
       "title": "Tech & AI",
-      "lead": null,
-      "items": []
+      "lead": {
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "snippet": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+        "source": "TechCrunch"
+      },
+      "items": [
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Inference startup Baseten raises $3B at $30B valuation",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "snippet": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+          "snippet": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+          "snippet": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+          "snippet": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "snippet": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "snippet": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "YouTube TV’s base plan price is increasing by $7",
+          "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+          "snippet": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+          "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+          "snippet": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "snippet": "Pillowfort will be available to users aged 18 and above at launch.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+          "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+          "snippet": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+          "source": "TechCrunch"
+        }
+      ]
     },
     {
       "id": "sports",
       "title": "Sports",
-      "lead": null,
-      "items": []
+      "lead": {
+        "title": "Το NBA LIVE στο Gazzetta",
+        "url": "https://www.gazzetta.gr/basketball/nba/2592006/nba-live-sto-gazzetta",
+        "snippet": "Παρακολουθήστε LIVE στο Gazzetta την εξέλιξη των τριών αναμετρήσεων στον «μαγικό κόσμο του NBA».",
+        "source": "Gazzetta"
+      },
+      "items": [
+        {
+          "title": "Βαθμολογία EuroLeague: Έτσι διαμορφώθηκε πριν τα παιχνίδια Παναθηναϊκού και Ολυμπιακού",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592071/bathmologia-euroleague-etsi-diamorfothike-prin-ta-paihnidia",
+          "snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της EuroLeague πριν τις αναμετρήσεις Παναθηναϊκού και Ολυμπιακού στο φινάλε της 15ης αγωνιστικής.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Χάποελ Τελ Αβίβ: Τρίζει η καρέκλα του Ιτούδη, σύμφωνα με τους Ισραηλινούς",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592070/hapoel-tel-abib-trizei-i-thesi-toy-itoydi-symfona-me-toys-israilinoys",
+          "snippet": "Σε δύσκολη θέση φαίνεται να βρίσκεται ο Δημήτρης Ιτούδης μετά τη νέα ήττα της Χάποελ Τελ Αβίβ, όπως αναφέρει ισραηλινός δημοσιογράφος.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Βίρτους Μπολόνια - Παρτίζαν 83-89: Ο Κάρλικ Τζόουνς «έγραψε» το πικρό αντίο της Βίρτους στη PalaDozza",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592069/birtoys-mpolonia-partizan-83-89-o-karlik-tzooyns-egrapse-pikro-antio",
+          "snippet": "Με τον Κάρλικ Τζόουνς να πραγματοποιεί ηγετική εμφάνιση, η Παρτίζαν πέρασε νικηφόρα από την έδρα της Βίρτους με 89-83, γράφοντας με τον πικρό επίλογο της παρουσίας της Μπολόνια στη θρυλική PalaDozza.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Coppa Italia: Στα προημιτελικά η Γιουβέντους",
+          "url": "https://www.gazzetta.gr/football/kypello-italias/2592068/coppa-italia-sta-proimitelika-i-gioybentoys",
+          "snippet": "Η Γιουβέντους επικράτησε 2-1 της Σασουόλο εντός έδρας και βρέθηκε στα προημιτελικά του κυπέλλου Ιταλίας. Ρόμα ή Βερόνα στους «8».",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Τότεναμ - Φούλαμ 1-1: Φρένο στο νικηφόρο σερί των Spurs",
+          "url": "https://www.gazzetta.gr/football/premier-league/2592067/totenam-foylam-1-1-freno-sto-nikiforo-seri-ton-spurs",
+          "snippet": "Η Φούλαμ κατάφερε να βάλει στοπ στο νικηφόρο σερί της Τότεναμ, η οποία έμεινε στο 1-1 στο Λονδίνο και περιορίστηκε στην 8η θέση της Premier League.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Ολυμπιακός: Ο Γιάρεμτσουκ ανέβασε πανηγυρικό post με Βασίλη Καρρά",
+          "url": "https://www.gazzetta.gr/football/kypello-elladas/2592066/olympiakos-o-giaremtsoyk-anebase-panigyriko-post-me-basili-karra",
+          "snippet": "Το τραγούδι «Γύρισε» του Βασίλη Καρρά διάλεξε ο Ουκρανός διεθνής στράικερ σε έναν εκ των Insta Stories του μετά το Ολυμπιακός - Παναθηναϊκός.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Γιατί πρέπει να βάζετε μπάλες αλουμινόχαρτου στην κατάψυξη: Το κόλπο που κάνει τον καθαρισμό ευκολότερο",
+          "url": "https://www.gazzetta.gr/plus/2591953/giati-prepei-na-bazete-mpales-aloyminohartoy-stin-katapsyxi-kolpo-poy-kanei-ton",
+          "snippet": "Ένα απλό οικιακό κόλπο με αλουμινόχαρτο βοηθά να αφαιρείτε ευκολότερα τον πάγο από την κατάψυξη, χωρίς να προκαλείτε φθορές στα τοιχώματά της",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Μπασκόνια - Μακάμπι Τελ Αβίβ 89-64: Τη «διέλυσε»!",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592065/mpaskonia-makampi-tel-abib-89-64-tin-dielyse",
+          "snippet": "Εύκολο βράδυ είχε η Μπασκόνια, αφού επικράτησε της Μακάμπι Τελ Αβίβ με 89-64 για την 15η αγωνιστική της EuroLeague.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Ρεάλ - Μπαρτσελόνα 89-77: «Βασιλική» επικράτηση στο classico!",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592064/real-mpartselona-89-77-basiliki-epikratisi-sto-classico",
+          "snippet": "Η Ρεάλ Μαδρίτης μετέτρεψε το ντέρμπι με την Μπαρτσελόνα σε... παράσταση για έναν ρόλο κερδίζοντας εύκολα την μεγάλη της αντίπαλο me 89-77 για την 15η αγωνιστική της Euroleague.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Ολυμπιακός: Η «μάχη» των στράικερ σε μία θέση όπου δεν υπάρχει ξεκάθαρο Νο1 για βασικός",
+          "url": "https://www.gazzetta.gr/football/superleague/2592046/olympiakos-i-mahi-ton-straiker-se-mia-thesi-opoy-den-yparhei-xekatharo",
+          "snippet": "Απόντος του μεγάλου φετινού άτυχου Αγιούμπ Ελ Καμπί υπάρχουν τρεις στράικερ στον Ολυμπιακό που επιχειρούν την καθιέρωσή τους ως βασικοί.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "EuroLeague: Υποκλίθηκε στον Σάσα Ντανίλοβιτς στην Μπολόνια",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592063/euroleague-ypoklithike-ston-sasa-ntanilobits-stin-mpolonia",
+          "snippet": "Ο Σάσα Ντανίλοβιτς γνώρισε την αποθέωση στην αναμέτρηση της Βίρτους με την Παρτίζαν, δύο ομάδων με τις οποίες έγραψε τη δική του ιστορία στο ευρωπαϊκό μπάσκετ, με τον ιταλικό σύλλογο να τον εντάσσει στο Hall of Fame του.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Το παρασκήνιο του εξωδίκου Καρβέλα σε Λιάγκα και η αναστάτωση στον ΑΝΤ1",
+          "url": "https://www.gazzetta.gr/plus/2592060/paraskinio-toy-exodikoy-karbela-se-liagka-kai-i-anastatosi-ston-ant1",
+          "snippet": "Η αναφορά του Γιώργου Λιάγκα στο «Πρωινό» προκάλεσε την αντίδραση του Νίκου Καρβέλα, ο οποίος έστειλε εξώδικο στον ΑΝΤ1.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "Μπάγερν-Παρί 77-87: Με εξαιρετικούς Ιφί και Ρόντεν πέτυχε την 8η σερί νίκη στη Euroleague",
+          "url": "https://www.gazzetta.gr/basketball/euroleague/2592061/mpagern-pari-77-87-me-exairetikoys-ifi-kai-ronten-petyhe-tin-8i-seri",
+          "snippet": "Με τον Ναντίρ Ιφί και τον Τζάρεντ Ρόντεν να πραγματοποιούν μεγάλη εμφάνιση η Παρί επικράτησε εύκολα (87-77) της Μπάγερν στο Μόναχο για την 15η αγωνιστική της Euroleague έχοντας πλέον 8 σερί νίκες στη διοργάνωση.",
+          "source": "Gazzetta"
+        },
+        {
+          "title": "NASA: Το εντυπωσιακό «Αυγό του Δράκου» που αποκαλύπτει τα μυστικά δύο γιγάντιων άστρων",
+          "url": "https://www.gazzetta.gr/plus/2592055/nasa-entyposiako-aygo-toy-drakoy-poy-apokalyptei-ta-mystika-dyo-gigantion-astron",
+          "snippet": "Μια εντυπωσιακή διαστημική φωτογραφία αποκαλύπτει ένα σπάνιο νεφέλωμα, το οποίο σχηματίζεται από τα αέρια που εκτοξεύει ένα σύστημα δύο τεράστιων άστρων.",
+          "source": "Gazzetta"
+        }
+      ]
     },
     {
       "id": "art-science",
       "title": "Art / Science",
-      "lead": null,
-      "items": []
+      "lead": {
+        "title": "Best TV Shows of 2026",
+        "url": "https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html",
+        "snippet": "Our television critics on the best shows of the year.",
+        "source": "NYT Arts"
+      },
+      "items": [
+        {
+          "title": "The Filmmakers Training Their Lens on Polar Bears and People",
+          "url": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
+          "snippet": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "This Art Scammer’s Latest Con Was for the F.B.I.",
+          "url": "https://www.nytimes.com/2026/12/03/arts/design/leslie-roberts-warhol-art-fraud.html",
+          "snippet": "Leslie Roberts has left his customers, an ex-wife and his children feeling betrayed. Could he find redemption as a government informant?",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "How Harvard Math Students Are Using A.I.",
+          "url": "https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html",
+          "snippet": "Harvard professors are studying what happens when their math students use A.I. Some of their findings are surprising.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "The TV Shows the Most Times Readers Want to Watch",
+          "url": "https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html",
+          "snippet": "This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "The World’s Largest Wildlife Crossing Opens Near Los Angeles",
+          "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
+          "snippet": "The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors",
+          "url": "https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html",
+          "snippet": "The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal.",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s",
+          "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
+          "snippet": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "‘What Would Happen if I Screamed?’ Surviving Marina Abramovic’s Boot Camp",
+          "url": "https://www.nytimes.com/2026/12/03/arts/design/marina-abramovic-balkan-erotic-epic-art-workshop.html",
+          "snippet": "We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+          "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+          "snippet": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo",
+          "url": "https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html",
+          "snippet": "The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women.",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "How Many Species Still Exist?",
+          "url": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
+          "snippet": "And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy",
+          "url": "https://www.nytimes.com/2026/12/03/arts/television/pride-and-prejudice-review-netflix.html",
+          "snippet": "Netflix’s new Jane Austen adaptation, starring Emma Corrin and Jack Lowden, is a refreshing take on a familiar favorite.",
+          "source": "NYT Arts"
+        },
+        {
+          "title": "A.I. Has Upended Math. Is Physics Next?",
+          "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+          "snippet": "The need to test theories in the world will limit what the technology can do on its own. But physicists say it’s becoming increasingly skilled — and useful.",
+          "source": "NYT Science"
+        },
+        {
+          "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
+          "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
+          "snippet": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
+          "source": "NYT Arts"
+        }
+      ]
     }
   ]
 }
